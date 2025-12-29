@@ -1,0 +1,1 @@
+For the front end i used simple React with typescript template. The back end is built with Django and Python, while the database is managed using SQLite for simplicity since this is my first time doing this sort of stuff.
